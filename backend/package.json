@@ -5,9 +5,12 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --target=node22 --outfile=dist/index.js --external:@ai-sdk/google --external:ai --external:zod --external:dotenv",
+    "build:server": "esbuild src/server.ts --bundle --platform=node --target=node22 --outfile=dist/server.js --external:@ai-sdk/google --external:ai --external:zod --external:dotenv",
     "typecheck": "node --max-old-space-size=8192 node_modules/typescript/bin/tsc --noEmit",
     "start": "node dist/index.js",
-    "dev": "ts-node --transpile-only src/index.ts"
+    "start:server": "node dist/server.js",
+    "dev": "ts-node --transpile-only src/index.ts",
+    "dev:server": "ts-node --transpile-only src/server.ts"
   },
   "dependencies": {
     "@ai-sdk/google": "^2.0.115",
