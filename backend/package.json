@@ -1,0 +1,21 @@
+{
+  "name": "ai-ops-agent-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI Ops Agent Skills - Gestion des Commandes & Logistique",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.115",
+    "ai": "^5.0.294",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
