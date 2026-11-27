@@ -4,7 +4,7 @@
   "description": "Backend for AI Ops Agent Skills - Gestion des Commandes & Logistique",
   "main": "dist/index.js",
   "scripts": {
-    "build": "node --max-old-space-size=8192 node_modules/typescript/bin/tsc -p tsconfig.build.json",
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node22 --outfile=dist/index.js --external:@ai-sdk/google --external:ai --external:zod",
     "typecheck": "node --max-old-space-size=8192 node_modules/typescript/bin/tsc --noEmit",
     "start": "node dist/index.js",
     "dev": "ts-node --transpile-only src/index.ts"
@@ -12,10 +12,11 @@
   "dependencies": {
     "@ai-sdk/google": "^2.0.115",
     "ai": "^5.0.294",
-    "zod": "^3.23.8"
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.5.0"
   }
