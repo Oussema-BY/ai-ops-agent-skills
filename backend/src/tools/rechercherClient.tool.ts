@@ -10,7 +10,7 @@ import { DB_CLIENTS } from '../db/database';
 
 export const rechercherClient = tool({
   description: 'Recherche un client par son nom complet ou son email pour obtenir son identifiant unique (CLI-XXX).',
-  parameters: z.object({
+  inputSchema: z.object({
     requete: z.string().min(2).describe('Nom ou adresse email du client'),
   }),
   execute: async ({ requete }) => {

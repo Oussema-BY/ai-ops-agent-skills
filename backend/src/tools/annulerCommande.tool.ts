@@ -10,7 +10,7 @@ import { DB_COMMANDES } from '../db/database';
 
 export const annulerCommande = tool({
   description: 'Annule une commande existante si et seulement si elle n a pas encore été expédiée.',
-  parameters: z.object({
+  inputSchema: z.object({
     commandeId: z
       .string()
       .regex(/^CMD-\d{4}$/, 'Format attendu : CMD-XXXX')

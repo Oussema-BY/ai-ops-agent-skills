@@ -10,7 +10,7 @@ import { DB_COMMANDES } from '../db/database';
 
 export const listerCommandesClient = tool({
   description: 'Récupère l historique des commandes d un client à partir de son clientId.',
-  parameters: z.object({
+  inputSchema: z.object({
     clientId: z
       .string()
       .regex(/^CLI-\d{3}$/, 'Format attendu : CLI-XXX')
