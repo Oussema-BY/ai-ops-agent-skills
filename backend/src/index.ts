@@ -4,6 +4,7 @@
 // Mirrors the original scenario block exactly.
 // =============================================================================
 
+import 'dotenv/config';
 import { executerAgentAvecSkill } from './agent/agent.engine';
 import { commandeSkill } from './skills/commande.skill';
 
